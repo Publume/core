@@ -45,7 +45,7 @@
     "cheerio": "^1.1.2",
     "jsdom": "26.1.0",
     "rss-parser": "^3.13.0",
-    "zod": "^4.0.0"
+    "zod": "^4.5.4"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.7",
